@@ -2,4 +2,4 @@
 
 see https://adventofcode.com/
 
-*Note*: AI was used only to speed up setup, not to solve any of the advent calendar tasks.
+*Note*: I setup an AI tutor with opencode to get feedback on my solutions *after* I got my stars. I want to use this as a learning opportunity and to experiment with how well AI can actually teach something, by giving constructive? feedback.
